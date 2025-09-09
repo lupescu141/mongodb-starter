@@ -7,7 +7,7 @@ import cors from 'cors';
 
 import {notFound, errorHandler} from './middlewares';
 import api from './api';
-import {MessageResponse} from './types/Messages';
+import {MessageResponse} from '../src/types/Messages';
 
 const app = express();
 
